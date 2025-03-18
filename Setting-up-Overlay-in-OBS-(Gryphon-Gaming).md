@@ -42,7 +42,9 @@ These should fill out any missing files.
 
 Now we just need to setup StreamGryph, this part is fairly easy.
 
-First you want to download the latest release of StreamGryph from the [Releases page](https://github.com/TheManiacMartian/streamgryph/releases). Pick the version depending on your operating system.
+First you want to download the latest release of StreamGryph from the [Releases page](https://github.com/TheManiacMartian/streamgryph/releases). 
+
+Note that if you are running on mac, you will need to run the exe through [Wine](https://www.winehq.org/)
 
 From here you simply drag the executable file into the overlay folder, it should fit in like this:
 
