@@ -46,4 +46,8 @@ First you want to download the latest release of StreamGryph from the [Releases 
 
 From here you simply drag the executable file into the overlay folder, it should fit in like this:
 
+<img alt="download zip" src="https://i.gyazo.com/7be824add40ece3fe6d6b2780d568eb4.png" width="500px">
 
+If the file gets flagged for being a virus, make sure to let it through the antivirus as an exception.
+
+From here it should work! Let me know in the server (@themaniacmartian) if you need any help.
