@@ -25,7 +25,7 @@ From here we can import the Scene Collection into OBS. To do this open OBS, and 
 <img alt="download zip" src="https://i.gyazo.com/3bde3390a1316924d327ad27eafd1b7f.png" width="500px">
 
 Now just select the matching `Gryphon_Gaming_Esports.json` file inside of the overlay folder to import into OBS.
-(Ex. for Marvel Rivals, select `Gryphon_Gaming_Esports__Marvel Rivals.json`)
+(Ex. for Marvel Rivals, select `Gryphon_Gaming_Esports__Marvel_Rivals.json`)
 
 ### Missing Files
 <img alt="download zip" src="https://i.gyazo.com/6ff1dd27dca680b2b1ee703b9cf5406e.png" width="500px">
