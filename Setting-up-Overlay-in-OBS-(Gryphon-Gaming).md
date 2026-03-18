@@ -19,6 +19,13 @@ There are a few ways to download this to your computer, but if you are not looki
 
 From there you can extract the zip into a safe folder to contain the assets for streams.
 
+## Font Installation
+THE FONT FOR THE STREAM NEEDS TO BE INSTALLED FROM [HERE](https://www.dafont.com/moderniz.font).
+
+After downloading it please install it to your computer by opening it and clicking on install font.
+
+After it is installed restart OBS and set the font for all text scenes (if it didn't already set itself).
+
 ## Importing into OBS
 From here we can import the Scene Collection into OBS. To do this open OBS, and at the top of the screen go to `Scene Collection->Import`
 
